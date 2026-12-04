@@ -26,6 +26,9 @@ Customize FF8's gameplay with options to suit your preferences!
         • Bahamut rare item: Fix rare item drop and mug probabilities.
         • True randomness: Make random outcomes less predictable instead of repeating the game's usual random sequence.
 
+    ◆ Game improvement ◆
+        • Status visuals during effects: Status icons (Blind, Silence, Poison...) and Doom's countdown stay shown while a spell, item or GF plays.
+
     ◆ Difficulty balance ◆
         • Limit break not refreshable: Prevent repeatedly switching characters to make a limit break appear.
         • No GF Heal: GFs can only recover HP through items, instead of walking or staying at hotels.
@@ -41,16 +44,17 @@ Customize FF8's gameplay with options to suit your preferences!
     ◆ Cronos team ◆
         • Hobbitdur: The code master.
         • Nihil: The one who actually gets things done.
-        • DangerousDom: The mad tester.
+        • DangerousDom: The mad tester and card guy.
         • Malekith: The mathematician.
+        • PeterSly: The historian.
 
     ◆ Special thanks ◆
         • SlimeBucket for the preview
         • Unicorngoulash for the limit break fix.
     </Description>
   <LatestVersion>
-    <Version>1.2</Version>
-    <ReleaseDate>2026-11-27</ReleaseDate>
+    <Version>1.3</Version>
+    <ReleaseDate>2026-12-04</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/customizer_preview.png</PreviewImage>
     <ReleaseNotes>
@@ -85,8 +89,10 @@ Customize FF8's gameplay with options to suit your preferences!
         Needs Junction VIII 1.5.1.15 or later: each option's code is loaded only while that option is On.
     • 1.2
         Add Translucent text boxes under Quality of life (Off by default).
+    • 1.3
+        Add a Game improvement section with Status visuals during effects (Off by default).
     </ReleaseNotes>
-    <DownloadSize>4445</DownloadSize>
+    <DownloadSize>4981</DownloadSize>
     <Link>iroj://Url/https$download.tsunamods.com?id=24</Link>
   </LatestVersion>
   <Link>https://discord.gg/A7uFA4WqQY</Link>
