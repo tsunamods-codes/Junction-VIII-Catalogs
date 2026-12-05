@@ -29,8 +29,8 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
   <LatestVersion>
-    <Version>1.0</Version>
-    <ReleaseDate>2026-12-04</ReleaseDate>
+    <Version>1.1</Version>
+    <ReleaseDate>2026-12-05</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
@@ -53,6 +53,9 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
         Removed NoUnequippedOnDream (caused bugs when switching GFs).
     • 0.8: Split from FF8 Gameplay Customizer mod.
     • 1.0: Demo release: discover what we've made!
+    • 1.1:
+        Leaving a long magazine page (the Compendium Index, among others) no longer leaves a black screen.
+        The Fire Cavern time limit choices show the right times.
 
 
     </ReleaseNotes>
