@@ -29,8 +29,8 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
   <LatestVersion>
-    <Version>1.1</Version>
-    <ReleaseDate>2026-12-05</ReleaseDate>
+    <Version>1.2</Version>
+    <ReleaseDate>2026-12-09</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
@@ -56,10 +56,18 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 1.1:
         Leaving a long magazine page (the Compendium Index, among others) no longer leaves a black screen.
         The Fire Cavern time limit choices show the right times.
-
+    • 1.2:
+        Fix the mechanic of the Balamb gas station.
+        Fix some cameras in battle.
+        Fix game crash when all team was pre-petrified.
+        Fix tutorials.
+        Fix flickering with Sleepel and Bio, and many others.
+        Fix Adel, Griever and Ultimecia vanishing during the Renzokuken.
+        Fix scan text and soldiers model in scan.
+        Fix invoc crashing the game in FF8 Remastered:
 
     </ReleaseNotes>
-    <DownloadSize>47996</DownloadSize>
+    <DownloadSize>48066</DownloadSize>
     <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
   </LatestVersion>
   <Link>https://discord.gg/A7uFA4WqQY</Link>
