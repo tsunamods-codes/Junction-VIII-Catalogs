@@ -31,11 +31,13 @@ Every option is On by default, except Auto New Game and Train codes 5 and 6.
         • PeterSly: The historian.
     </Description>
   <LatestVersion>
-    <Version>1.5</Version>
+    <Version>1.6</Version>
     <ReleaseDate>2026-12-13</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage />
     <ReleaseNotes>
+    • 1.6
+        Train Hatch edge cases fixed
     • 1.5
 	    New option: Timber outdoors TV (On by default)
         Train Hatch: fix the option, which had no effect.
