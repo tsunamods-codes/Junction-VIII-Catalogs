@@ -21,6 +21,7 @@ Every option is On by default, except Auto New Game and Train codes 5 and 6.
         • Train codes 5 and 6: The Timber train codes can also use 5 and 6, entered by pressing two buttons together.
         • Disc change screen: The "Insert the next disc" picture now appears at the end of each disc.
         • Memory card: The Chocobo World menu says "MEMORY CARD Slot 1" again, as on PlayStation, instead of "GAME FOLDER".
+        • Timber outdoors TV: The red text shown scrolling on Timber's big outdoors TV can be read when you first get there, like in the Japanese version.
 
     ◆ Cronos team ◆
         • Hobbitdur: The code master.
@@ -31,11 +32,12 @@ Every option is On by default, except Auto New Game and Train codes 5 and 6.
     </Description>
   <LatestVersion>
     <Version>1.5</Version>
-    <ReleaseDate>2026-12-12</ReleaseDate>
+    <ReleaseDate>2026-12-13</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage />
     <ReleaseNotes>
     • 1.5
+	    New option: Timber outdoors TV (On by default)
         Train Hatch: fix the option, which had no effect.
     • 1.4
         New option: Train codes 5 and 6 (Off by default).
@@ -49,7 +51,7 @@ Every option is On by default, except Auto New Game and Train codes 5 and 6.
     • 1.0
         Initial release.
     </ReleaseNotes>
-    <DownloadSize>5145</DownloadSize>
+    <DownloadSize>5149</DownloadSize>
     <Link>iroj://Url/https$modcdn.win/Hobbitdur/archeology.zip</Link>
   </LatestVersion>
   <Link>https://discord.gg/A7uFA4WqQY</Link>
