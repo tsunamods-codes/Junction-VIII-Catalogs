@@ -29,11 +29,14 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
   <LatestVersion>
-    <Version>1.4</Version>
+    <Version>1.5</Version>
     <ReleaseDate>2026-12-13</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
+    • 1.5:
+        Eva reworked, lots of new dodgeable attacks
+        Train Hatch edge cases fixed
     • 1.4:
 	    Fixed infinite Fire Cavern rewards exploit
     • 1.3:
