@@ -6,18 +6,18 @@
   <Category>Gameplay</Category>
   <Description>
     Press F5 to quicksave while exploring or from the in-game menu. F9 reloads the quicksave without returning to the title screen.
-    In battle or Triple Triad, F5 saves a temporary checkpoint. F9 restores it during that same encounter, or returns to the disk quicksave if there is no encounter checkpoint.
+    In battle or Triple Triad, F5 saves a temporary checkpoint. F9 restores it during that same encounter, or returns to the disk quicksave if there is no encounter checkpoint. The mod uses its own quicksave files and supports the FFNx AddMoreItems extended inventory.
     Tested on Steam Remastered with Junction VIII 1.5.1, FFNx 1.25.2.0 and the FF8 1.2 US Nvidia executable used by Junction VIII. This mod loads a native DLL.
   </Description>
   <Link>https://github.com/capisoft-lib/ffviii-quick-save</Link>
   <GameLanguage>EN, FR</GameLanguage>
   <LatestVersion>
-    <Link>iroj://Url/https$github.com/capisoft-lib/ffviii-quick-save/releases/download/v1.10/FFVIII.Quick.Save.iroj</Link>
-    <Version>1.10</Version>
-    <ReleaseDate>2026-12-12</ReleaseDate>
+    <Link>iroj://Url/https$github.com/capisoft-lib/ffviii-quick-save/releases/download/v1.11/FFVIII.Quick.Save.iroj</Link>
+    <Version>1.11</Version>
+    <ReleaseDate>2026-12-14</ReleaseDate>
     <CompatibleGameVersions>Steam</CompatibleGameVersions>
-    <ReleaseNotes>First public release with direct F5 and F9 shortcuts and temporary battle and Triple Triad checkpoints.</ReleaseNotes>
-    <DownloadSize>138</DownloadSize>
+    <ReleaseNotes>Supports the full 255-slot FFNx AddMoreItems inventory in disk quicksaves and encounter checkpoints, including battle item selections. Older quicksaves remain readable.</ReleaseNotes>
+    <DownloadSize>141</DownloadSize>
   </LatestVersion>
   <Tags>
     <string>quicksave</string>
