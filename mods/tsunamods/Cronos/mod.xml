@@ -29,33 +29,24 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
   <LatestVersion>
-    <Version>1.2</Version>
-    <ReleaseDate>2026-12-09</ReleaseDate>
+    <Version>1.5</Version>
+    <ReleaseDate>2026-12-13</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
-    • 0.1
-        Added MaximumDraw, DamageCap, NoMagicDepletion.
-    • 0.2
-        Added 255AP, SaveAnywhere, BahamutRareItem, GerogeroUncensored, NoUnequippedOnDream, NoXP.
-    • 0.3
-        Fixed SaveAnywhere.
-    • 0.4
-        Added DamageFormulaUpdate, LimitbreakNotRefreshable, JunctionDependOfLevel, JunctionDependOfMinLevelQuantity, TrueRandomness, G-Soldier.
-    • 0.5
-        Changed DamageFormulaUpdate, DrawNotLimited.
-    • 0.6
-        Added AiRework, QueenForest, TripleTryhard, SquallComputeHit, 255HitCanFail, GerogeroUncensoredMenu, GerogeroUncensoredBattle,
-        DrawPoint, FieldRework, MngrpRework, ShopRework, WIP, MonsterRework/Balanced.
-        Fixed SaveAnywhere.
-    • 0.7:
-        Fixed worldmap draw by modifying SquallComputeHit; fixed DrawRework/Draw100; fixed encounters in forests.
-        Removed NoUnequippedOnDream (caused bugs when switching GFs).
-    • 0.8: Split from FF8 Gameplay Customizer mod.
-    • 1.0: Demo release: discover what we've made!
-    • 1.1:
-        Leaving a long magazine page (the Compendium Index, among others) no longer leaves a black screen.
-        The Fire Cavern time limit choices show the right times.
+    • 1.5:
+        Eva reworked, lots of new dodgeable attacks
+        Train Hatch edge cases fixed
+    • 1.4:
+	    Fixed infinite Fire Cavern rewards exploit
+    • 1.3:
+        First Card values rework
+		Added new save points
+		Fixes to some monsters AI
+		Improved Ifrit fight
+		Improved clarity of X-ATM092
+		Improved Balamb Bulletin Board
+		Buffed Phoenix Down and G-Returner
     • 1.2:
         Fix the mechanic of the Balamb gas station.
         Fix some cameras in battle.
@@ -64,10 +55,31 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
         Fix flickering with Sleepel and Bio, and many others.
         Fix Adel, Griever and Ultimecia vanishing during the Renzokuken.
         Fix scan text and soldiers model in scan.
-        Fix invoc crashing the game in FF8 Remastered:
-
+        Fix invoc crashing the game in FF8 Remastered.
+    • 1.1:
+        Leaving a long magazine page (the Compendium Index, among others) no longer leaves a black screen.
+        The Fire Cavern time limit choices show the right times.
+    • 1.0: Demo release: discover what we've made!
+    • 0.8: Split from FF8 Gameplay Customizer mod.
+    • 0.7:
+    • 0.6
+        Added AiRework, QueenForest, TripleTryhard, SquallComputeHit, 255HitCanFail, GerogeroUncensoredMenu, GerogeroUncensoredBattle,
+        DrawPoint, FieldRework, MngrpRework, ShopRework, WIP, MonsterRework/Balanced.
+        Fixed SaveAnywhere.
+        Fixed worldmap draw by modifying SquallComputeHit; fixed DrawRework/Draw100; fixed encounters in forests.
+        Removed NoUnequippedOnDream (caused bugs when switching GFs).
+    • 0.5
+        Changed DamageFormulaUpdate, DrawNotLimited.
+    • 0.4
+        Added DamageFormulaUpdate, LimitbreakNotRefreshable, JunctionDependOfLevel, JunctionDependOfMinLevelQuantity, TrueRandomness, G-Soldier.
+    • 0.3
+        Fixed SaveAnywhere.
+	• 0.2
+        Added 255AP, SaveAnywhere, BahamutRareItem, GerogeroUncensored, NoUnequippedOnDream, NoXP.
+    • 0.1
+        Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-    <DownloadSize>48066</DownloadSize>
+    <DownloadSize>48723</DownloadSize>
     <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
   </LatestVersion>
   <Link>https://discord.gg/A7uFA4WqQY</Link>

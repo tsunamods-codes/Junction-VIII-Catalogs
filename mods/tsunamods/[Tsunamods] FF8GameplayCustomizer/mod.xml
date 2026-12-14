@@ -15,8 +15,8 @@ Customize FF8's gameplay with options to suit your preferences!
         • Draw - Battle: Choose normal battle drawing, uncapped drawing based on MAG, or Draw 100.
         • Draw - Field: Draw 100 from field draw points, up to your stock limit.
         • Draw - World map: Draw 100 from world-map draw points, up to your stock limit.
-        • Keep junctions in dreams: Dream characters inherit their normal counterparts' full junction setups.
-        • GF junction swap: Take a GF junctioned to another character, after a confirmation.
+        • Keep Junctions in dreams: Dream characters inherit their normal counterparts' full Junction setups.
+        • GF Junction swap: Take a GF Junctioned to another character, after a confirmation.
         • Translucent text boxes: Every text box is semi-transparent, instead of some of them being grey.
         • No critical hit flash: Remove the white screen flash on critical hits.
         • AP modifier: Choose an AP multiplier or earn 255 AP after each battle. Thanks to Satan-fatalityz for funding part of this!
@@ -26,7 +26,8 @@ Customize FF8's gameplay with options to suit your preferences!
     ◆ Game fix ◆
         • Bahamut rare item: Fix rare item drop and mug probabilities.
         • True randomness: Make random outcomes less predictable instead of repeating the game's usual random sequence.
-        • Auto junction fix: The Auto junction no longer ignores Triple for Hit, the only spell affected in the original game.
+        • Auto Junction fix: The Auto Junction no longer ignores Triple for Hit, the only spell affected in the original game.
+        • Eva display fix: The menus show a character's real Eva, instead of a value about 2.5 times too low.
 
     ◆ Game improvement ◆
         • Status visuals during effects: Status icons (Blind, Silence, Poison...) and Doom's countdown stay shown while a spell, item or GF plays.
@@ -34,11 +35,11 @@ Customize FF8's gameplay with options to suit your preferences!
     ◆ Difficulty balance ◆
         • Limit break not refreshable: Prevent repeatedly switching characters to make a limit break appear.
         • No GF Heal: GFs can only recover HP through items, instead of walking or staying at hotels.
-        • Junction value rework: Base junction bonuses on character level, or on the lower of character level and magic stock.
+        • Junction value rework: Base Junction bonuses on character level, or on the lower of character level and magic stock.
         • Selphie can miss: Allow Selphie's attacks to miss, including with her ultimate weapon.
         • Squall can miss: Allow Squall and Seifer's attacks to miss, with Blind reducing their accuracy.
         • Individual EXP: Calculate battle EXP from each character's own level, helping lower-level party members catch up.
-        • GF level cap: Limit GF EXP growth according to the level of their junctioned character.
+        • GF level cap: Limit GF EXP growth according to the level of their Junctioned character.
         • Shared EXP: Recruited characters outside the battle party also get a third of the battle EXP, and the results screen shows all of them.
         • No pause during Zell's Duel: Disable pausing during Zell's Duel limit break.
         • Healing uses Spirit: Cure, Cura and Curaga heal based on the caster's SPR instead of MAG, and so does Life / Full-life damage on a Zombie.
@@ -55,51 +56,53 @@ Customize FF8's gameplay with options to suit your preferences!
         • Unicorngoulash for the limit break fix.
     </Description>
   <LatestVersion>
-    <Version>1.4</Version>
-    <ReleaseDate>2026-12-09</ReleaseDate>
+    <Version>1.5</Version>
+    <ReleaseDate>2026-12-12</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/customizer_preview.png</PreviewImage>
     <ReleaseNotes>
-    • 0.1
-        Add Draw - Battle, Damage cap increased and No magic depletion.
-    • 0.2
-        Add AP modifier and EXP modifier.
-    • 0.3
-        Add Save anywhere.
-    • 0.4
-        Fix field and world-map drawing for Draw 100.
-    • 0.5
-        Split Draw 100 into independent battle, field and world-map options.
-    • 0.6
-        Add Bahamut rare item, True randomness, Gerogero uncensored card, Gerogero uncensored battle and Keep junctions in dreams.
-        Enable Difficulty Balance options and improve Squall can miss.
-    • 0.7
-        Add a Censorship Fix section for Gerogero uncensored card, Gerogero uncensored battle, Selphie scan tilt, Armory red blood and Red armbands.
-    • 0.8
-        Move Censorship Fix and Archeology into their own mods: [Cronos Team] Uncensored and [Cronos Team] Archeology.
-        Install those mods to keep using their options.
-    • 0.9
-        Add Individual EXP, GF level cap and No pause during Zell's Duel under Difficulty Balance. All three options are Off by default.
-        Individual EXP and GF level cap by Malekith.
-    • 1.0
-        Add GF junction swap under Quality of life (Off by default).
-        Add Shared EXP under Difficulty Balance (Off by default).
+    • 1.5
+        Add EvaDisplay, on by default
+    • 1.4
+        Add No critical hit flash under Quality of life (Off by default).
+        Add Auto Junction fix under Game fix (Off by default).
+        Junction value rework: the Auto Junction picks the spells that give the best bonus with the option's rules.
+        Status visuals during effects: fix the squares shown on Poison and other statuses while some effects play (Ice Breath, Cronos's Arctic Wind).
+    • 1.3
+        Add a Game improvement section with Status visuals during effects (Off by default).
+    • 1.2
+        Add Translucent text boxes under Quality of life (Off by default).
     • 1.1
         Add Healing uses Spirit under Difficulty Balance (Off by default).
         Shared EXP: characters outside the battle party get a third of the battle EXP.
-        Keep junctions in dreams: fix the bug on disc 3 load, the Switch Party menu and before Laguna's dreams.
+        Keep Junctions in dreams: fix the bug on disc 3 load, the Switch Party menu and before Laguna's dreams.
         Needs Junction VIII 1.5.1.15 or later: each option's code is loaded only while that option is On.
-    • 1.2
-        Add Translucent text boxes under Quality of life (Off by default).
-    • 1.3
-        Add a Game improvement section with Status visuals during effects (Off by default).
-    • 1.4
-        Add No critical hit flash under Quality of life (Off by default).
-        Add Auto junction fix under Game fix (Off by default).
-        Junction value rework: the Auto junction picks the spells that give the best bonus with the option's rules.
-        Status visuals during effects: fix the squares shown on Poison and other statuses while some effects play (Ice Breath, Cronos's Arctic Wind).
+    • 1.0
+        Add GF Junction swap under Quality of life (Off by default).
+        Add Shared EXP under Difficulty Balance (Off by default).
+    • 0.9
+        Add Individual EXP, GF level cap and No pause during Zell's Duel under Difficulty Balance. All three options are Off by default.
+        Individual EXP and GF level cap by Malekith.
+    • 0.8
+        Move Censorship Fix and Archeology into their own mods: [Cronos Team] Uncensored and [Cronos Team] Archeology.
+        Install those mods to keep using their options.
+    • 0.7
+        Add a Censorship Fix section for Gerogero uncensored card, Gerogero uncensored battle, Selphie scan tilt, Armory red blood and Red armbands.
+    • 0.6
+        Add Bahamut rare item, True randomness, Gerogero uncensored card, Gerogero uncensored battle and Keep Junctions in dreams.
+        Enable Difficulty Balance options and improve Squall can miss.
+    • 0.5
+        Split Draw 100 into independent battle, field and world-map options.
+    • 0.4
+        Fix field and world-map drawing for Draw 100.
+    • 0.3
+        Add Save anywhere.
+    • 0.2
+        Add AP modifier and EXP modifier.
+    • 0.1
+        Add Draw - Battle, Damage cap increased and No magic depletion.
     </ReleaseNotes>
-    <DownloadSize>5116</DownloadSize>
+    <DownloadSize>5262</DownloadSize>
     <Link>iroj://Url/https$download.tsunamods.com?id=24</Link>
   </LatestVersion>
   <Link>https://discord.gg/A7uFA4WqQY</Link>
