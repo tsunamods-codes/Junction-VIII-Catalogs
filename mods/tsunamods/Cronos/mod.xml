@@ -15,7 +15,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
         • Hobbitdur: The code master.
         • Nihil: The one who actually gets things done.
         • DangerousDom: The mad tester and card guy.
-        • Malekith: The mathematician.
+        • Malekith: The statistician.
         • PeterSly: The historian.
 
     ◆ Special thanks ◆
@@ -29,11 +29,16 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
   <LatestVersion>
-    <Version>1.6</Version>
+    <Version>1.7</Version>
     <ReleaseDate>2026-12-15</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
+    • 1.7:
+        Fixed item consumption in Quistis's Overload and sidequests
+        Quistis's Overload goes back to 0 after each use
+        Fixed the message showing which refines a GF level up unlocks
+        Devour effects reworked, more monsters can be devoured
     • 1.6:
         Quistis limit improved
         Cover reworked
