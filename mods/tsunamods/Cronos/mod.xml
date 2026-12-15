@@ -25,15 +25,23 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
         • Maki for his reverse engineering work.
         • myst6re for the Deling tool and reverse engineering work.
 
-        Join the team or follow the news by clicking the link! Help Hobbit continue this work by supporting him on Patreon!
+        Join the team or follow the news by clicking the link! Help us continue this work by supporting us on Patreon!
 
     </Description>
   <LatestVersion>
-    <Version>1.5</Version>
-    <ReleaseDate>2026-12-13</ReleaseDate>
+    <Version>1.6</Version>
+    <ReleaseDate>2026-12-15</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
+    • 1.6:
+        Quistis limit improved
+        Cover reworked
+        Reflect only breaks when it bounces a spell that deals damage
+        Balamb garden sidequest improved
+        Some Speedrunner nightmare fixes
+        Fixed a crash when Ifrit attacks
+        Fixed items teaching the wrong GF ability
     • 1.5:
         Eva reworked, lots of new dodgeable attacks
         Train Hatch edge cases fixed
@@ -79,7 +87,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 0.1
         Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-    <DownloadSize>48723</DownloadSize>
+    <DownloadSize>50080</DownloadSize>
     <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
   </LatestVersion>
   <Link>https://discord.gg/A7uFA4WqQY</Link>
