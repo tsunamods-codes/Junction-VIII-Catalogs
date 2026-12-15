@@ -1342,13 +1342,11 @@ Customize FF8's gameplay with options to suit your preferences!
         • Unicorngoulash for the limit break fix.
     </Description>
       <LatestVersion>
-        <Version>1.6</Version>
-        <ReleaseDate>2026-12-15</ReleaseDate>
+        <Version>1.5</Version>
+        <ReleaseDate>2026-12-12</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/customizer_preview.png</PreviewImage>
         <ReleaseNotes>
-    • 1.6
-        Keep Junctions in dreams: Kiros and Ward keep their junctions through the whole dream, the Trabia and Esthar dreams included.
     • 1.5
         Add EvaDisplay, on by default
     • 1.4
