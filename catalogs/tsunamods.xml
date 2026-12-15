@@ -259,7 +259,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
         • Hobbitdur: The code master.
         • Nihil: The one who actually gets things done.
         • DangerousDom: The mad tester and card guy.
-        • Malekith: The mathematician.
+        • Malekith: The statistician.
         • PeterSly: The historian.
 
     ◆ Special thanks ◆
@@ -273,11 +273,17 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
       <LatestVersion>
-        <Version>1.6</Version>
+        <Version>1.8</Version>
         <ReleaseDate>2026-12-15</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
         <ReleaseNotes>
+    • 1.8:
+        Boost improved
+    • 1.7:
+        Fixed Quistis's Overload
+        Fixed the message showing which refines a GF level up unlocks
+        Devour effects revamped
     • 1.6:
         Quistis limit improved
         Cover reworked
@@ -331,7 +337,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 0.1
         Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-        <DownloadSize>50080</DownloadSize>
+        <DownloadSize>50082</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
       </LatestVersion>
       <Link>https://discord.gg/A7uFA4WqQY</Link>
