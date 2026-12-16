@@ -263,7 +263,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
         • PeterSly: The historian.
 
     ◆ Special thanks ◆
-	    • Noumsea for the Cronos logo.
+        • Noumsea for the Cronos logo.
         • Kurireddo for testing.
         • Lucifer for testing.
         • Maki for his reverse engineering work.
@@ -273,11 +273,13 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
       <LatestVersion>
-        <Version>1.9</Version>
+        <Version>1.91</Version>
         <ReleaseDate>2026-12-16</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
         <ReleaseNotes>
+    • 1.91:
+        Improve poison damage
     • 1.9:
         Fixed a visual glitch in the dorm night room.
     • 1.8:
@@ -339,7 +341,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 0.1
         Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-        <DownloadSize>50082</DownloadSize>
+        <DownloadSize>50086</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
       </LatestVersion>
       <Link>https://discord.gg/A7uFA4WqQY</Link>
