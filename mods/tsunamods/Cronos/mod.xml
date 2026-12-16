@@ -29,11 +29,13 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
   <LatestVersion>
-    <Version>1.8</Version>
-    <ReleaseDate>2026-12-15</ReleaseDate>
+    <Version>1.9</Version>
+    <ReleaseDate>2026-12-16</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
+    • 1.9:
+        Fixed a visual glitch in the dorm night room.
     • 1.8:
         Boost improved
     • 1.7:
