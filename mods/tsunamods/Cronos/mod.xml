@@ -29,11 +29,17 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
   <LatestVersion>
-    <Version>1.91</Version>
-    <ReleaseDate>2026-12-16</ReleaseDate>
+    <Version>1.92</Version>
+    <ReleaseDate>2026-12-17</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
+    • 1.92:
+        The Uncensored mod is now required
+        Added the Speedrunning training option: it turns Save anywhere on, without it Save anywhere is off
+        Quistis's Overload level follows the selected spell and has a colour
+        Fixed Fastitocalon animation
+        Adding warning for wrong FFNx version and for vanilla save loaded with cronos
     • 1.91:
         Improve poison damage
     • 1.9:
@@ -97,7 +103,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 0.1
         Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-    <DownloadSize>50086</DownloadSize>
+    <DownloadSize>50163</DownloadSize>
     <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
   </LatestVersion>
   <Link>https://discord.gg/A7uFA4WqQY</Link>
