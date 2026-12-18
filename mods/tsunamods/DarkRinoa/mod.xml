@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<Mod>
+  <ID>ce0071a6-34a1-4513-8c8c-b58c91f043f8</ID>
+  <Name>Dark Rinoa</Name>
+  <Author>Slimebucket + SquallTheRevenant + Nightfable</Author>
+  <Category>Field Textures</Category>
+  <Description> Dark Rinoa
+    "This is a reskin of Rinoa to make her more goth like.
+
+      This mod works on both REMASTERED and OG2013 editions!
+      On REMASTERED edition you have the choice between both REMASTERED and OG Models.
+
+      DarksRinoa created by Slimebucket
+    </Description>
+  <LatestVersion>
+    <Link>iroj://Url/https$www.gp-mc.net/mcindus/chump/darkrinoa.7z</Link>
+    <Version>1.00</Version>
+    <ReleaseDate>2026-12-17</ReleaseDate>
+    <CompatibleGameVersions>All</CompatibleGameVersions>
+    <PreviewImage>https://i.ibb.co/rKRG33nk/preview.png</PreviewImage>
+    <ReleaseNotes>
+Version 1.00 - Dark Rinoa First release. 
+      </ReleaseNotes>
+    <DownloadSize>15748</DownloadSize>
+  </LatestVersion>
+  <Link>https://www.nexusmods.com/finalfantasy8remastered/mods/58</Link>
+  <DonationLink />
+  <Tags>
+    <string>Squall</string>
+    <string>Textures</string>
+    <string>Dark</string>
+    <string>Slimebucket</string>
+  </Tags>
+</Mod>
