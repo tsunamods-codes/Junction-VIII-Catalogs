@@ -5,7 +5,7 @@
   <Author>Fated Courage + Slimebucket</Author>
   <Category>Field Textures</Category>
   <Description>Rebirth Flame Plus
-		Version 3.7 now out! Now works seamlessly with REMASTERED Edition and OG 2013! OG Upscaled option added
+		Version 3.8 now out! Now works seamlessly with REMASTERED Edition and OG 2013! OG Upscaled option added
 
 	For players who want character textures that closely resemble the original style of the game, just higher resolution.
 	
@@ -15,11 +15,12 @@
     J8 port, and extra texture work, eye fix by Slimebucket</Description>
   <LatestVersion>
     <Link>iroj://Url/https$www.gp-mc.net/mcindus/chump/flame_rebirth_plus.7z</Link>
-    <Version>3.7</Version>
-    <ReleaseDate>2026-11-22</ReleaseDate>
+    <Version>3.8</Version>
+    <ReleaseDate>2026-12-17</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://i.ibb.co/xqJpwMnG/preview.png</PreviewImage>
     <ReleaseNotes>
+    v3.8 - Devina edit Squall fix
     v3.7 - Rinoa BATTLE texture fix for OGUPscale option
 		v3.6 - weapon fixes for REMASTERED Edition
 		v3.5 - OGUpscaled got fixes, missile base g-soldier outfits fixed
