@@ -1383,8 +1383,10 @@ Customize FF8's gameplay with options to suit your preferences!
         • Draw - Battle: Choose normal battle drawing, uncapped drawing based on MAG, or Draw 100.
         • Draw - Field: Draw 100 from field draw points, up to your stock limit.
         • Draw - World map: Draw 100 from world-map draw points, up to your stock limit.
+        • Move-Find on the world map: With Siren's Move-Find, the draw points of the world map are visible too.
         • Keep Junctions in dreams: Dream characters inherit their normal counterparts' full Junction setups.
         • GF Junction swap: Take a GF Junctioned to another character, after a confirmation.
+        • Quick stat Junction: The button that clears a Junction also Junctions the best free spell on an empty stat.
         • Translucent text boxes: Every text box is semi-transparent, instead of some of them being grey.
         • No critical hit flash: Remove the white screen flash on critical hits.
         • AP modifier: Choose an AP multiplier or earn 255 AP after each battle. Thanks to Satan-fatalityz for funding part of this!
@@ -1416,7 +1418,7 @@ Customize FF8's gameplay with options to suit your preferences!
         • Hobbitdur: The code master.
         • Nihil: The one who actually gets things done.
         • DangerousDom: The mad tester and card guy.
-        • Malekith: The mathematician.
+        • Malekith: The statistician.
         • PeterSly: The historian.
 
     ◆ Special thanks ◆
@@ -1424,11 +1426,19 @@ Customize FF8's gameplay with options to suit your preferences!
         • Unicorngoulash for the limit break fix.
     </Description>
       <LatestVersion>
-        <Version>1.6</Version>
-        <ReleaseDate>2026-12-15</ReleaseDate>
+        <Version>1.8</Version>
+        <ReleaseDate>2026-12-23</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/customizer_preview.png</PreviewImage>
         <ReleaseNotes>
+    • 1.8
+        Add Quick stat Junction under Quality of life (Off by default). Idea by TriPsyko.
+        Add Move-Find on the world map under Quality of life (Off by default). Idea by Vincent Wood.
+    • 1.7
+        Fix a crash with PSX Triad HD Restoration (its Quality of life option) on question boxes, when Squall attacks or in Zell's Duel.
+        Squall can miss, No pause during Zell's Duel, Junction value rework (level and stock) and Limit break not refreshable now load a DLL instead of writing code into free space of the game.
+        Squall can miss: a miss after a good trigger (R1) now plays the enemy's dodge, not its critical hit reaction.
+        No GF Heal: walking on the world map no longer heals GFs either (before, only walking in towns and other areas was covered).
     • 1.6
         Keep Junctions in dreams: Kiros and Ward keep their junctions through the whole dream, the Trabia and Esthar dreams included.
     • 1.5
@@ -1472,7 +1482,7 @@ Customize FF8's gameplay with options to suit your preferences!
     • 0.1
         Add Draw - Battle, Damage cap increased and No magic depletion.
     </ReleaseNotes>
-        <DownloadSize>5262</DownloadSize>
+        <DownloadSize>6884</DownloadSize>
         <Link>iroj://Url/https$download.tsunamods.com?id=24</Link>
       </LatestVersion>
       <Link>https://discord.gg/A7uFA4WqQY</Link>
