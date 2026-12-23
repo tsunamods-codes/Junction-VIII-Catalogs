@@ -1,41 +1,52 @@
 <?xml version="1.0"?>
 <Mod>
   <ID>3d7436a1-2cd7-4503-821a-910b0f7aa7e3</ID>
-  <Name>FF8 ILP (International Language Patch)</Name>
-  <Author>Hobbitdur &amp; Myst6re</Author>
+  <Name>[Cronos Team] FF8 ILP (International Language Patch)</Name>
+  <Author>Cronos Team</Author>
   <Category>Gameplay</Category>
-  <Description>Patch the English version of the game to one of the following languages: French, Spanish, German, Italian, Japanese. Includes a full retranslation of original Japanese script into English. 
+  <Description>Patch the English version of the game to one of the following languages: French, Spanish, German, Italian, Japanese, Vietnamese. Includes a full retranslation of original Japanese script into English.
+
+    ◆ Cronos team ◆
+        • Hobbitdur: The code master.
+        • Nihil: The one who actually gets things done.
+        • DangerousDom: The mad tester and card guy.
+        • Malekith: The statistician.
+        • PeterSly: The historian.
+
+    ◆ Special thanks ◆
+        • myst6re for the retro-engineering and his Deling tool.
+        • Riccardo for heavy beta testing of ShumiTranslator.
+        • Martin for the preview image.
+        • asm65816 for the original Vietnamese patch.
+        • squallleonhart93 for completing and correcting the Vietnamese translation.
   </Description>
   <LatestVersion>
-    <Version>1.9</Version>
-    <ReleaseDate>2026-11-25</ReleaseDate>
+    <Version>2.0</Version>
+    <ReleaseDate>2026-12-23</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/preview_ilp.png</PreviewImage>
     <ReleaseNotes>
 Release note:
-  - 0.1: Release of French patch
-  - 0.2: Adding card game misc. text, language texture to the French language, fixing Help menu not appearing
-  - 1.0: Adding languages: Spanish, German and Italian
-  - 1.1: Fixing German field text. Applying the fix to all languages
-  - 1.2: Fixing test seed having always NO as correct value. Adding disc change image in every language for 2000 version.
-  - 1.3: Fix Italian mod and add card text + draw text translation (Thanks to @myst6re)
-  - 1.4: Add world text (draw point, aubel,...) (Thanks to @myst6re) and fixing menu bug
-  - 1.5: Fix world map not loading monsters
-  - 1.6: Fix menu crashing in name selection
-  - 1.7: Fix scan text
-  - 1.8: Added English retranslation of the original Japanese
+  - 2.0: Added Vietnamese (asm65816's Vietnamese patch, completed and corrected by squallleonhart93, with a new DejaVu Sans Mono font and more capital letters). French, German, Italian and Spanish: added the location names and Angelo's moves in the menu, the GF names (on a New Game), the place names of the world map, the menu and battle icons ("Target", "Miss"...) and the signs and screens of the rooms, and fixed descriptions with missing or wrong words and the tutorial and magazine pages (missing, cut or overlapping text). All of these and Japanese: fixed the battle messages with wrong words (Draw, Mug, Card, level changes...). Japanese: fixed "Miss" being cut
   - 1.9: Added Japanese (original Japanese PC data, requires FFNx 1.25.0 or later). Fix German ending movie. English retranslation corrections by PeterSly
+  - 1.8: Added English retranslation of the original Japanese
+  - 1.7: Fix scan text
+  - 1.6: Fix menu crashing in name selection
+  - 1.5: Fix world map not loading monsters
+  - 1.4: Add world text (draw point, aubel,...) (Thanks to @myst6re) and fixing menu bug
+  - 1.3: Fix Italian mod and add card text + draw text translation (Thanks to @myst6re)
+  - 1.2: Fixing test seed having always NO as correct value. Adding disc change image in every language for 2000 version.
+  - 1.1: Fixing German field text. Applying the fix to all languages
+  - 1.0: Adding languages: Spanish, German and Italian
+  - 0.2: Adding card game misc. text, language texture to the French language, fixing Help menu not appearing
+  - 0.1: Release of French patch
 Known limitation:
   - Card game "You lose" and others not translated =&gt; Use Card-RF
-  - Some UI not translated (like "Target" in battle), some specific graphic work to do =&gt; WIP
-Acknowledgment:
-  - Big thanks to myst6re for his Deling tool and all modification done on it for this mod
-  - Special thanks to Riccardo for heavy beta testing of ShumiTranslator
-  - Thanks to Martin for the preview image
-  - Thanks to Dulca for some asset work
-  - Thanks to PeterSly for the English retranslation from japanese
+  - Vietnamese: the small words in the menu and battle icons (like "Target" in battle) are in English
+  - The default names of Rinoa, Angelo, Boko and Griever are the English ones (they are in the exe)
+  - Vietnamese needs the high resolution font
 </ReleaseNotes>
-    <DownloadSize>543609</DownloadSize>
+    <DownloadSize>568391</DownloadSize>
     <Link>iroj://Url/https$modcdn.win/Hobbitdur/ilp.zip</Link>
   </LatestVersion>
   <Link>https://discord.com/channels/318179907098116106/1244453452394790992</Link>
