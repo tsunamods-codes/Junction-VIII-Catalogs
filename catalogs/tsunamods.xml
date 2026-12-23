@@ -266,7 +266,6 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     ◆ Special thanks ◆
         • Noumsea for the Cronos logo.
-        • Matthieu GERMAIN for the intro and outro music.
         • Kurireddo for testing.
         • Lucifer for testing.
         • Maki for his reverse engineering work.
@@ -276,27 +275,11 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
       <LatestVersion>
-        <Version>1.93</Version>
-        <ReleaseDate>2026-12-23</ReleaseDate>
+        <Version>1.92</Version>
+        <ReleaseDate>2026-12-17</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
         <ReleaseNotes>
-    • 1.93:
-        Squall's attacks and Renzokukens R1 timing now perfectly matches the animations (so it's gonna be a bit harder)
-        Inputs for Duel reworked
-        Fixed Fire Cavern rewards not being awarded
-        Grenades and Cluster Bombs now use their own formula
-        Improved phrasing in Compendium Vols.
-        Improved Fish Fins request
-        Improved base compatibility for all GFs to every character
-        Improved battle variety in Fire Cavern, reduced encounter rate
-        Increased encounter rate in Training Center
-        Status menu: no more stray double arrows between the buttons of Zell's Duel combos
-        Siren's Move-Find also shows the draw points of the world map
-        Quick stat Junction: the button that clears a Junction also Junctions the best free spell on an empty stat
-        Minor monster adjustments
-        Minor item prices adjustments
-        A lot of small 30 FPS animation fixes
     • 1.92:
         The Uncensored mod is now required
         Added the Speedrunning training option: it turns Save anywhere on, without it Save anywhere is off
@@ -366,7 +349,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 0.1
         Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-        <DownloadSize>50964</DownloadSize>
+        <DownloadSize>50163</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
       </LatestVersion>
       <Link>https://discord.gg/A7uFA4WqQY</Link>
