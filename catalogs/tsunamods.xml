@@ -276,15 +276,19 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
       <LatestVersion>
-        <Version>1.93</Version>
+        <Version>1.94</Version>
         <ReleaseDate>2026-12-23</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
         <ReleaseNotes>
+    • 1.94:
+        Fixed the battle freezing when Bio, Quake or Quaka was cast several times in a row (Double, Triple, Slot)
+        Selphie's Slot never gives more than 3 casts: the extra ones were lost and could cause bugs
     • 1.93:
         Squall's attacks and Renzokukens R1 timing now perfectly matches the animations (so it's gonna be a bit harder)
         Inputs for Duel reworked
         Fixed Fire Cavern rewards not being awarded
+		More Blue Magic tuning
         Grenades and Cluster Bombs now use their own formula
         Improved phrasing in Compendium Vols.
         Improved Fish Fins request
