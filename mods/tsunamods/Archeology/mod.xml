@@ -27,15 +27,17 @@ Every option is On by default, except Auto New Game and Train codes 5 and 6.
         • Hobbitdur: The code master.
         • Nihil: The one who actually gets things done.
         • DangerousDom: The mad tester and card guy.
-        • Malekith: The mathematician.
+        • Malekith: The statistician.
         • PeterSly: The historian.
     </Description>
   <LatestVersion>
-    <Version>1.6</Version>
-    <ReleaseDate>2026-12-13</ReleaseDate>
+    <Version>1.7</Version>
+    <ReleaseDate>2026-12-23</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage />
     <ReleaseNotes>
+    • 1.7
+        Train codes 5 and 6: the two buttons must now be pressed within 0.1 s of each other (was 0.2 s).
     • 1.6
         Train Hatch edge cases fixed
     • 1.5
