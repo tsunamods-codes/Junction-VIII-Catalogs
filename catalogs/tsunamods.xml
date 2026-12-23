@@ -1239,8 +1239,8 @@ A much harder version of the vanilla game.
         frames, three card backs, icons and boards independently of the card subjects.
     </Description>
       <LatestVersion>
-        <Version>1.7</Version>
-        <ReleaseDate>2026-11-25</ReleaseDate>
+        <Version>1.8</Version>
+        <ReleaseDate>2026-12-23</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/card-rf-logo.png</PreviewImage>
         <ReleaseNotes>
@@ -1252,8 +1252,9 @@ A much harder version of the vanilla game.
         - 1.5: New Vanilla enhanced option (credits to XHRIS and Slimebuck)
         - 1.6: Full artwork, Mix artwork/enhanced vanilla and Enhanced vanilla
         - 1.7: Japanese language. The language follows FF8 ILP's Language when FF8 ILP is enabled. Full artwork card names follow each language's game text
+        - 1.8: Vietnamese language (with FF8 ILP's Vietnamese)
     </ReleaseNotes>
-        <DownloadSize>1222220</DownloadSize>
+        <DownloadSize>1222223</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/card-rf.zip</Link>
       </LatestVersion>
       <Link>https://discord.gg/tsunamods-community-277610501721030656</Link>
