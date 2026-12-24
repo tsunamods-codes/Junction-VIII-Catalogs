@@ -1176,6 +1176,60 @@ Release note:
       </Tags>
     </Mod>
     <Mod>
+      <ID>ec7e9aff-521b-4dc9-bdbf-a606534b51a2</ID>
+      <Name>[Cronos Team] Vanilla card enhanced</Name>
+      <Author>Cronos Team</Author>
+      <Category>Battle Textures</Category>
+      <Description>
+            ► The original Triple Triad cards, in HD ◄
+
+The 110 cards as you know them: same monsters, same poses, same framing, at 8 times the resolution.
+They are not upscaled: it's a photo taken from the game files.
+
+    ◆ How they were made ◆
+        • Monsters, bosses and GFs: the 3D model, in the pose and from the angle of the original card.
+        • Angelo and the characters: the official illustrations they were cut from.
+
+    ◆ Two sets ◆
+        • Original: the models of the first game, those the cards were made from. The closest to the original cards.
+        • Remaster: the models of FF8 Remastered. Sharper, but Square Enix painted 48 of them again: their faces, colours or
+          details are not always those of the cards. The other monsters are the same in both games.
+
+You can use it alongside PSX Triad HD Restoration or Card-RF to get their numbers, icons and boards, with these cards.
+Order is automatic.
+Gerogero is blue, or red when "Gerogero uncensored card" is on in [Cronos Team] Uncensored.
+
+    ◆ Cronos team ◆
+        • Hobbitdur: The code master.
+        • Nihil: The one who actually gets things done.
+        • DangerousDom: The mad tester and card guy.
+        • Malekith: The statistician.
+        • PeterSly: The historian.
+    </Description>
+      <LatestVersion>
+        <Version>1.0</Version>
+        <ReleaseDate>2026-12-21</ReleaseDate>
+        <CompatibleGameVersions>All</CompatibleGameVersions>
+        <PreviewImage>https://modcdn.win/Hobbitdur/vanilla_card_enhanced_preview.png</PreviewImage>
+        <ReleaseNotes>
+    • 1.0
+        Initial release.
+    </ReleaseNotes>
+        <DownloadSize>148055</DownloadSize>
+        <Link>iroj://Url/https$modcdn.win/Hobbitdur/vanilla_card_enhanced.zip</Link>
+      </LatestVersion>
+      <Link>https://discord.gg/A7uFA4WqQY</Link>
+      <DonationLink>https://www.patreon.com/c/HobbitMods</DonationLink>
+      <Tags>
+        <string>ff8</string>
+        <string>card</string>
+        <string>tripletriad</string>
+        <string>texture</string>
+        <string>cronos</string>
+        <string>hobbitdur</string>
+      </Tags>
+    </Mod>
+    <Mod>
       <ID>edf84006-5502-4341-a864-4baab690d7bb</ID>
       <Name>[Cronos Team] Vanilla hard mode</Name>
       <Author>Cronos Team</Author>
