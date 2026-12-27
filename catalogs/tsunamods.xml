@@ -276,11 +276,16 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
       <LatestVersion>
-        <Version>1.94</Version>
-        <ReleaseDate>2026-12-23</ReleaseDate>
+        <Version>1.95</Version>
+        <ReleaseDate>2026-12-27</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
         <ReleaseNotes>
+    • 1.95:
+        Seifer's attack R1 timing and slash sound now match his animation too, like Squall's
+        Squall's 2x Cut: the second cut's R1 timing now matches the animation
+        Fix cluster bomb from enemies
+        Fix exp not awarded on forced encounters in dollet
     • 1.94:
         Fixed the battle freezing when Bio, Quake or Quaka was cast several times in a row (Double, Triple, Slot)
         Selphie's Slot never gives more than 3 casts: the extra ones were lost and could cause bugs
@@ -370,7 +375,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 0.1
         Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-        <DownloadSize>50964</DownloadSize>
+        <DownloadSize>50965</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
       </LatestVersion>
       <Link>https://discord.gg/A7uFA4WqQY</Link>
