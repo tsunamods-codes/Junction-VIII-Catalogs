@@ -58,7 +58,7 @@ Version 0.1 [Initial Preview Release]:&#xD;
       <Description>
             ► Unused features found in the game data and code, made usable again ◄
 
-Every option is On by default, except Auto New Game.
+Every option is On by default, except Auto New Game and Train codes 5 and 6.
 
     ◆ Archeology ◆
         • Refine GF level: Restore the refine GF level check still in the game code (Dark Matter and Hero-trial need a level 100 GF).
@@ -67,7 +67,6 @@ Every option is On by default, except Auto New Game.
         • Omega Weapon level 100: Omega Weapon is always level 100, like on PlayStation.
         • Succession of Sorceress Power: Unlock the never-reachable Information topic "Succession of Sorceress Power" at Edea's house (disc 3).
         • PlayStation organ: Restore the PlayStation organ of Ultimecia Castle: 8 notes instead of 4, and each note opens its own grate.
-        • PlayStation battle transitions: Fights open with the PlayStation's screen effects, one for normal fights and one for bosses.
         • Parking Lights: Restore the unused blinking effect of the red lights in Balamb Garden's parking lot.
         • Train Hatch: The hatch in Timber Owl's base can now be opened.
         • Train codes 5 and 6: The Timber train codes can also use 5 and 6, entered by pressing two buttons together.
@@ -83,15 +82,11 @@ Every option is On by default, except Auto New Game.
         • PeterSly: The historian.
     </Description>
       <LatestVersion>
-        <Version>1.8</Version>
-        <ReleaseDate>2026-12-28</ReleaseDate>
+        <Version>1.7</Version>
+        <ReleaseDate>2026-12-23</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage />
         <ReleaseNotes>
-    • 1.8
-        New option: PlayStation battle transitions (On by default).
-        Timber TV: added the scrolling red text.
-        Train codes 5 and 6 is now On by default.
     • 1.7
         Train codes 5 and 6: the two buttons must now be pressed within 0.1 s of each other (was 0.2 s).
     • 1.6
@@ -111,7 +106,7 @@ Every option is On by default, except Auto New Game.
     • 1.0
         Initial release.
     </ReleaseNotes>
-        <DownloadSize>7470</DownloadSize>
+        <DownloadSize>5149</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/archeology.zip</Link>
       </LatestVersion>
       <Link>https://discord.gg/A7uFA4WqQY</Link>
