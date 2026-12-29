@@ -276,14 +276,23 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
       <LatestVersion>
-        <Version>1.96</Version>
+        <Version>1.97</Version>
         <ReleaseDate>2026-12-28</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
         <ReleaseNotes>
+    • 1.97:
+        The title menu lists the FFNx, Junction VIII and mod versions (for speedrun event)
+        PlayStation battle transitions (needs Archeology 1.8)
+        Improved field soldiers
+        More varied encounters in the Training Center
+        Moogle Charm heals 22% of the GFs' max HP (was 5%)
+        Fix the sky zooming for an instant in Ifrit's, Brothers' and Leviathan's summons
+        Minor balance and text fixes
     • 1.96:
-        An attack already confirmed on an enemy that becomes untargetable (Creeps) now misses if it's the only enemy left
-        Selphie's Slot can give more than 3 casts again, one after another without a pause: Confu up to 5, Reaper 12, Meteor 4, Flare 5
+        Fix Selphie's Slot: more than 3 casts work again
+        Slow lands more easily on bosses
+        Fix Glacial Eye's death animation delay
     • 1.95:
         Seifer's attack R1 timing and slash sound now match his animation too, like Squall's
         Squall's 2x Cut: the second cut's R1 timing now matches the animation
@@ -378,7 +387,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 0.1
         Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-        <DownloadSize>51235</DownloadSize>
+        <DownloadSize>51647</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
       </LatestVersion>
       <Link>https://discord.gg/A7uFA4WqQY</Link>
