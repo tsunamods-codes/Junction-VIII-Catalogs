@@ -6,11 +6,16 @@
   <Category>Minigames</Category>
   <Description>PSX TRIAD HD RESTORATION Fully replaces the Triple Triad textures with a faithful, high&#45;definition recreation of the original PSX design.
 
+&#9632; REQUIREMENTS
+FFNx 1.26.0 or newer, for both Remastered and Non&#45;Remastered. With an older version the cards of the last row of the texture show a thin line of the background color under the frame.
+Junction VIII 1.6.0 or newer, needed by the Auto language.
+FF8 International Language Pack &#40;ILP&#41; 2.0 or newer, only to play in Vietnamese.
+
 &#9632; CARD DESIGN
-All 110 cards artwork and layout faithful to the original PSX version. Alignment corrections in the last row of the cards, where the blue background showed slightly past the card border. Horizontal rendering width correction of the Alexander card.
+All 110 cards artwork and layout faithful to the original PSX version.
 
 &#9632; NUMBERS AND CHARACTERS
-Card power numbering, score, affinity bonus and typeface restored.
+Card power numbering, score, affinity bonus and typeface reworked.
 
 &#9632; ELEMENTAL ICONS
 Fire, Ice, Thunder, Wind, Earth, Water, Poison and Holy, recreated in good quality.
@@ -22,13 +27,19 @@ Challenging screen, grid and background also reworked. Slight corrections to the
 PSX&#45;style card back design and frames with their decorative elements and shape.
 
 &#9632; MATCH BANNERS
-Match banners &#40;You Win&#33;, You Lose, Draw, Same&#33;, Plus&#33; and Combo&#33;&#41; restored in high definition and translated into English, French, German, Spanish, Italian and Japanese.
+Match banners &#40;You Win&#33;, You Lose, Draw, Same&#33;, Plus&#33; and Combo&#33;&#41; reworked in high definition, centered on the board and translated into English, French, German, Spanish, Italian, Japanese and Vietnamese.
+
+&#9632; CARD COMMAND
+The card that appears in battle when the Card command turns an enemy into a card has the back of Original HD, and its effect &#40;explosion and vortex&#41; is smoothed and upscaled to 5x its original resolution.
+
+&#9632; VIETNAMESE FONT FIX
+Optional and disabled by default. Only for Remastered with FF8 International Language Pack &#40;ILP&#41; set to Vietnamese&#58; it replaces the HD font of the game with a Vietnamese one by SquallLeonhart93, because Remastered does not use the font of ILP and shows wrong letters. It changes the letters of the whole game, not only Triple Triad. Keep it Off with any other language, or with another mod that changes the font.
 
 &#9632; WIDESCREEN
-16&#58;9 and 16&#58;10 widescreen compatibility, without black bars. It works automatically when the game runs in true 16&#58;9 or true 16&#58;10 &#40;FFNx 1.25.0 or newer&#41;.
+16&#58;9 and 16&#58;10 widescreen compatibility, without black bars. It works automatically when the game runs in true 16&#58;9 or true 16&#58;10.
 
 &#9632; QUALITY OF LIFE
-Optional Triple Triad conveniences, all new additions and enabled by default. Turn Quality of Life Options Off to keep the game vanilla. A strip with Deck 1, Deck 2 and Best in the card selection screen &#40;the Menu button moves the hand pointer to it&#41;, Save Deck 1 and Save Deck 2 and a new Cancel match option in the match popup, Retry after a Draw and a counter with the copies you own under each card you can choose after winning. Available in English, French, German, Spanish, Italian and Japanese.
+Optional Triple Triad conveniences, all new additions and enabled by default. Turn Quality of Life Options Off to keep the game vanilla. A strip with Deck 1, Deck 2 and Best in the card selection screen &#40;the Menu button moves the hand pointer to it&#41;. The hand pointer starts on Best, and the button that challenges other characters to a match &#40;&#91;CARDGAME&#93; in the Junction VIII controls&#41; also confirms there, so pressing it repeatedly is enough to start a match with your Best cards. Also Save Deck 1 and Save Deck 2 and a new Cancel match option in the match popup, Retry after a Draw and a counter with the copies you own under each card you can choose after winning. Available in English, French, German, Spanish, Italian, Japanese and Vietnamese.
 
 &#9632; COMBO SOUND FIX
 In Triple Triad, Same and Plus play a sound but the Combo is silent. This option makes the Combo play that same sound. It is independent of the language and of Quality of Life. Off keeps the game vanilla.
@@ -36,19 +47,35 @@ In Triple Triad, Same and Plus play a sound but the Combo is silent. This option
 &#9632; BILINEAR FILTER
 At the moment, enabling the Bilinear Filter in FFNx causes texture alignment issues that also affect PSX Triad HD Restoration, with inconsistencies in borders, Frames, corners and the position of Numbers. Keep it disabled.</Description>
   <LatestVersion>
-    <Link>iroj://GDrive/13RDxJubFweasNchLn-5e_e27sVACqdAf</Link>
-    <Version>1.6</Version>
-    <ReleaseDate>2026-12-24</ReleaseDate>
+    <Link>iroj://GDrive/1ir0O4m7p1phTZrX7jqATwgMQ3LXp7Gq7</Link>
+    <Version>1.7</Version>
+    <ReleaseDate>2026-12-30</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
-    <PreviewImage>https://img.tedomum.net/data/FFVIII_PSX_Triad_HD_Restoration_J8Preview-271420.png</PreviewImage>
+    <PreviewImage>https://i.ibb.co/1GrPPVRY/PSXTRIAD-Logo.png</PreviewImage>
     <ReleaseNotes>&#8212;1.0 &#40;2026&#45;07&#45;23&#41;&#58; Initial release for FFVIII Remastered.
 &#8212;1.1 &#40;2026&#45;07&#45;28&#41;&#58; Several pose, color and resolution corrections and adjustments for accuracy purposes. Some models reworked.
 &#8212;1.2 &#40;2026&#45;07&#45;31&#41;&#58; Abadon Card tweaked. Elemental Icons reworked. Power value Numbers adjusted. General alignment corrections. Junction VIII version released.
 &#8212;1.3 &#40;2026&#45;10&#45;26&#41;&#58; Added options to choose between Original HD and Modern styles for the Frames, Cards&#39; Back and Numbers, independently. Minor corrections in some Designs &#40;including Abadon Card once again, as reported by Hellboy12345 on Nexus Mods&#41;, Frames, size and position. Compatible with both Remastered and Non&#45;Remastered through Junction VIII.
 &#8212;1.4 &#40;2026&#45;11&#45;04&#41;&#58; Added the Clean style to the Power Numbering Style option. Added a Language option to choose the language of the textures. Modern style reworked for both Frames and Cards&#39; Back. Modern Frames removed for regular Enemies and Bosses, as they deviated too much from the original game design. Fixed the Draw and Lose banners in Triple Triad appearing semi&#45;transparent. Corrections in the Torama, Wedge&#45;Biggs, Fujin&#45;Raijin and Funguar Cards. Added 16&#58;9 and 16&#58;10 widescreen compatibility. Reorganized the mod folders to avoid duplicated files and make the mod lighter.
 &#8212;1.5 &#40;2026&#45;12&#45;02&#41;&#58; Added the Quality of Life option&#58; with the possibility to save or load Deck 1, Deck 2 and Best, an option to cancel a match before starting it and an offer to Retry when a Draw occurs. Available in the official languages. Added a fix so the Combo banner plays a sound. Slight corrections to the board in the 3 aspect ratios so the cards sit more centered in their slots. Vertical alignment corrections in the last row of the Cards texture. Horizontal rendering size correction of the Alexander card.
-&#8212;1.6 &#40;2026&#45;12&#45;24&#41;&#58; Quality of Life&#58; a counter under each card you can choose after winning shows how many copies you own, in white, in yellow if you had it and lost it, and in blue if you never had it. The edges of the power numbers and the elemental icons of the cards are now smooth. The Quality of Life texts now adapt to the font in use, so mods that change the font, such as AxlRose WIP, no longer show stray symbols or cut words. Better spacing of the Deck names in every language. Fixed a crash with Ragnarok and made it compatible with the Triple Triad features of Cronos. The Spanish opening question mark is drawn correctly with every font. Corrected the spelling of Deck and Save in Japanese. Saved decks compatible with FFNx 1.26.2.</ReleaseNotes>
-    <DownloadSize>597990</DownloadSize>
+&#8212;1.6 &#40;2026&#45;12&#45;24&#41;&#58; Quality of Life&#58; a counter under each card you can choose after winning shows how many copies you own, in white, in yellow if you had it and lost it, and in blue if you never had it. The edges of the power numbers and the elemental icons of the cards are now smooth. The Quality of Life texts now adapt to the font in use, so mods that change the font, such as AxlRose WIP, no longer show stray symbols or cut words. Better spacing of the Deck names in every language. Fixed a crash with Ragnarok and made it compatible with the Triple Triad features of Cronos. The Spanish opening question mark is drawn correctly with every font. Corrected the spelling of Deck and Save in Japanese. Saved decks compatible with FFNx 1.26.2.
+&#8212;1.7 &#40;2026&#45;12&#45;30&#41;&#58;
+&#45; FFNx 1.26.0 and Junction VIII 1.6.0 or newer required.
+&#45; 30&#37; lighter &#40;from 1.43 GB to 1.00 GB&#41;.
+&#45; All the textures were exported again with a nearly lossless compression&#58; 99.5&#37; average color accuracy against the original artwork and 23&#37; fewer altered pixels.
+&#45; Smoother edges on every texture, treated one by one.
+&#45; Board adjusted so every card sits centered.
+&#45; QoL&#58; the &#91;CARDGAME&#93; button now also confirms in Deck 1, Deck 2 and Best. Hand pointer spawns directly on Best.
+&#45; Corrections in the Biggs&#45;Wedge, Fujin&#45;Raijin, Grat, Funguar, Bite Bug, Alexander and Ruby Dragon Cards, and loose pixels and see&#45;through spots removed in many others.
+&#45; Cards now placed the way FFNx 1.26 draws them.
+&#45; Match banners redone, now centered on the middle card of the board.
+&#45; Power numbers perfectly aligned.
+&#45; Fixed Phantom Cards glitch&#58; Loading a saved Deck skips the cards you no longer own.
+&#45; Added Vietnamese language.
+&#45; Card Command uses my card design, and its effect &#40;explosion and vortex&#41; is smoothed and upscaled to 5x.
+&#45; Added switches for all options for compatibility and combination with other mods.
+&#45; Optional Fixes&#58; Card Choice Input Fix and Board Elements Speed Fix.</ReleaseNotes>
+    <DownloadSize>470420</DownloadSize>
   </LatestVersion>
   <Link>https://forums.qhimm.com/index.php?topic=31211</Link>
   <DonationLink>https://www.tipeeestream.com/yorha-numberless/donation</DonationLink>
