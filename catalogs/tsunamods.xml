@@ -1502,7 +1502,6 @@ Customize FF8's gameplay with options to suit your preferences!
         • Quick stat Junction: The button that clears a Junction also Junctions the best free spell on an empty stat.
         • Translucent text boxes: Every text box is semi-transparent, instead of some of them being grey.
         • No critical hit flash: Remove the white screen flash on critical hits.
-        • Skip tutorials: The scenes no longer open the tutorial screens. The Tutorial menu still has them.
         • AP modifier: Choose an AP multiplier or earn 255 AP after each battle. Thanks to Satan-fatalityz for funding part of this!
         • EXP modifier: Earn from 0 EXP to x16 EXP. Thanks to Satan-fatalityz for funding part of this!
         • Save anywhere: Allow to save in any field, but keep a side save on normal save point to be sure.
@@ -1540,13 +1539,11 @@ Customize FF8's gameplay with options to suit your preferences!
         • Unicorngoulash for the limit break fix.
     </Description>
       <LatestVersion>
-        <Version>1.9</Version>
-        <ReleaseDate>2026-12-31</ReleaseDate>
+        <Version>1.8</Version>
+        <ReleaseDate>2026-12-23</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/customizer_preview.png</PreviewImage>
         <ReleaseNotes>
-    • 1.9
-        Add Skip tutorials under Quality of life (Off by default).
     • 1.8
         Add Quick stat Junction under Quality of life (Off by default). Idea by TriPsyko.
         Add Move-Find on the world map under Quality of life (Off by default). Idea by Vincent Wood.
@@ -1598,7 +1595,7 @@ Customize FF8's gameplay with options to suit your preferences!
     • 0.1
         Add Draw - Battle, Damage cap increased and No magic depletion.
     </ReleaseNotes>
-        <DownloadSize>6885</DownloadSize>
+        <DownloadSize>6884</DownloadSize>
         <Link>iroj://Url/https$download.tsunamods.com?id=24</Link>
       </LatestVersion>
       <Link>https://discord.gg/A7uFA4WqQY</Link>
