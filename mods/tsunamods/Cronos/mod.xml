@@ -30,11 +30,18 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
 
     </Description>
   <LatestVersion>
-    <Version>1.97</Version>
-    <ReleaseDate>2026-12-28</ReleaseDate>
+    <Version>1.98</Version>
+    <ReleaseDate>2026-12-31</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://modcdn.win/Hobbitdur/Cronos_Preview.png</PreviewImage>
     <ReleaseNotes>
+    • 1.98:
+        Added Cronos tutorial
+        Added Gravity as an element
+        Prices adjustments
+        Ifrit and Elvoret adjustments
+        Finished replacing G-Soldiers field models with Cronos ones
+        Flying monsters no longer dodge Quake and Quaka
     • 1.97:
         The title menu lists the FFNx, Junction VIII and mod versions (for speedrun event)
         PlayStation battle transitions (needs Archeology 1.8)
@@ -141,7 +148,7 @@ The motto is "Cronos is a mod that changes everything but keeps the original spi
     • 0.1
         Added MaximumDraw, DamageCap, NoMagicDepletion.
     </ReleaseNotes>
-    <DownloadSize>51647</DownloadSize>
+    <DownloadSize>52304</DownloadSize>
     <Link>iroj://Url/https$modcdn.win/Hobbitdur/cronos.zip</Link>
   </LatestVersion>
   <Link>https://discord.gg/A7uFA4WqQY</Link>
