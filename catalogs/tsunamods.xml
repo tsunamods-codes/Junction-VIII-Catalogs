@@ -743,13 +743,12 @@ ffnx conversion to ffnx Nameless27
         • squallleonhart93 for completing and correcting the Vietnamese translation.
   </Description>
       <LatestVersion>
-        <Version>2.1</Version>
-        <ReleaseDate>2027-01-01</ReleaseDate>
+        <Version>2.0</Version>
+        <ReleaseDate>2026-12-23</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/preview_ilp.png</PreviewImage>
         <ReleaseNotes>
 Release note:
-  - 2.1: Better mod compatibility: ILP now only brings the texts, so it translates the game over the other mods (the items stayed in English with Archeology's W-Item, for example). Requires FFNx 1.26.0 or later. Vietnamese: card rule names translated, spacing and wording fixes by squallleonhart93
   - 2.0: Added Vietnamese (asm65816's Vietnamese patch, completed and corrected by squallleonhart93, with a new DejaVu Sans Mono font and more capital letters). French, German, Italian and Spanish: added the location names and Angelo's moves in the menu, the GF names (on a New Game), the place names of the world map, the menu and battle icons ("Target", "Miss"...) and the signs and screens of the rooms, and fixed descriptions with missing or wrong words and the tutorial and magazine pages (missing, cut or overlapping text). All of these and Japanese: fixed the battle messages with wrong words (Draw, Mug, Card, level changes...). Japanese: fixed "Miss" being cut
   - 1.9: Added Japanese (original Japanese PC data, requires FFNx 1.25.0 or later). Fix German ending movie. English retranslation corrections by PeterSly
   - 1.8: Added English retranslation of the original Japanese
@@ -764,13 +763,12 @@ Release note:
   - 0.2: Adding card game misc. text, language texture to the French language, fixing Help menu not appearing
   - 0.1: Release of French patch
 Known limitation:
-  - The texts that another mod adds or changes stay in the language of that mod
   - Card game "You lose" and others not translated =&gt; Use Card-RF
   - Vietnamese: the small words in the menu and battle icons (like "Target" in battle) are in English
   - The default names of Rinoa, Angelo, Boko and Griever are the English ones (they are in the exe)
   - Vietnamese needs the high resolution font
 </ReleaseNotes>
-        <DownloadSize>458911</DownloadSize>
+        <DownloadSize>568391</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/ilp.zip</Link>
       </LatestVersion>
       <Link>https://discord.com/channels/318179907098116106/1244453452394790992</Link>
