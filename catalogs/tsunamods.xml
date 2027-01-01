@@ -1382,8 +1382,8 @@ A much harder version of the vanilla game.
         frames, three card backs, icons and boards independently of the card subjects.
     </Description>
       <LatestVersion>
-        <Version>1.8</Version>
-        <ReleaseDate>2026-12-23</ReleaseDate>
+        <Version>1.9</Version>
+        <ReleaseDate>2027-01-01</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://modcdn.win/Hobbitdur/card-rf-logo.png</PreviewImage>
         <ReleaseNotes>
@@ -1396,6 +1396,7 @@ A much harder version of the vanilla game.
         - 1.6: Full artwork, Mix artwork/enhanced vanilla and Enhanced vanilla
         - 1.7: Japanese language. The language follows FF8 ILP's Language when FF8 ILP is enabled. Full artwork card names follow each language's game text
         - 1.8: Vietnamese language (with FF8 ILP's Vietnamese)
+        - 1.9: Vietnamese card names corrected (Grat, Ko Moguri, Namutaru Utoku)
     </ReleaseNotes>
         <DownloadSize>1222223</DownloadSize>
         <Link>iroj://Url/https$modcdn.win/Hobbitdur/card-rf.zip</Link>
